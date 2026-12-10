@@ -151,7 +151,8 @@ endif
 
 # Device-specific settings
 PRODUCT_PACKAGES += \
-    XiaomiParts
+    XiaomiSettings \
+    XiaomiSettingsOverlayCommon
 
 # Display
 PRODUCT_PACKAGES += \
